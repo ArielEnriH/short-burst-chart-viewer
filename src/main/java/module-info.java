@@ -1,0 +1,8 @@
+module ehb.project.shortburstchartviewer {
+    requires javafx.controls;
+    requires javafx.fxml;
+
+
+    opens ehb.project.shortburstchartviewer to javafx.fxml;
+    exports ehb.project.shortburstchartviewer;
+}
